@@ -1,0 +1,21 @@
+{
+  "name": "aarogita-clinic-os",
+  "private": true,
+  "packageManager": "npm@11.17.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "clean": "turbo run clean"
+  },
+  "devDependencies": {
+    "supabase": "^3.8.0",
+    "turbo": "^2.4.0",
+    "typescript": "^5.7.3"
+  }
+}
